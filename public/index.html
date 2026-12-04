@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>도토리 숲 카트</title>
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="cv"></canvas>
+<div id="hud" class="hide"><div class="pill" id="hLap"></div><div class="pill" id="hPos"></div><div class="pill" id="hTime"></div>
+ <div id="board" class="hide"><div id="btitle">🏆 순위 ▾</div><ol id="blist"></ol><button id="bagain" class="hide">대기실로 (다시 하기)</button><p class="sm hide" id="bwait">방장이 누르면 대기실로 돌아가요</p></div>
+ <div id="keys">↑↓←→ 주행 · Shift 드리프트 · Space 부스터 · Z 아이템 · 1~6 이모지</div>
+ <div id="gauge"><i id="gFill"></i><b id="gTxt">DRIFT로 채우기</b></div>
+ <div id="item"><span id="itIcon"></span><b id="itKey">Z</b></div>
+ <div id="awards"></div><div id="emo"></div><div id="feed"></div><div id="spec" class="hide">👀 관전 중 — 다음 판부터 함께 달려요!</div></div>
+<div id="rc" class="hide">🔌 연결이 끊겼어요. 다시 연결하는 중…</div>
+<div id="big"></div><div id="toast"></div>
+
+<div id="home" class="screen"><div class="card">
+ <h1>🍄 도토리 숲 카트</h1><p id="hint">닉네임을 정하고 방을 만들어 친구를 초대해요!</p>
+ <input id="nick" maxlength="10" placeholder="닉네임 (최대 10자)"><button id="go">방 만들기</button></div></div>
+
+<div id="lobby" class="screen hide"><div class="card">
+ <h2>대기실</h2><div id="code"></div>
+ <input id="link" readonly><button class="b2" id="copy">초대 링크 복사</button>
+ <p class="sm" id="cnt"></p><ul id="plist"></ul>
+ <p class="sm">🗳️ 가고 싶은 맵에 투표하세요! 가장 많은 표를 받은 맵으로 달려요</p><div id="maps"></div>
+ <button id="start">🏁 경주 시작!</button><p class="sm" id="wait">방장이 시작하기를 기다리는 중…</p>
+ <p class="sm">↑↓←→ 주행 · Shift 드리프트 · Space 부스터</p></div></div>
+
+<script src="maps.js"></script>
+<script src="physics.js"></script>
+<script src="items.js"></script>
+<script src="game.js"></script></body></html>
